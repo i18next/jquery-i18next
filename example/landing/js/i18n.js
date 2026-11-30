@@ -22,7 +22,7 @@ const rerender = () => {
 
 const locizeOptions = {
   projectId: '8d751621-323e-4bda-94c8-7d2368102e62',
-  apiKey: '302aca54-2ea8-4b9f-b5f0-df1369c59427' // YOU should not expose your apps API key to production!!!
+  apiKey: '' // your API key, only to add missing keys in development; never commit it or expose it in production
 };
 
 i18next.on('editorSaved', rerender); // used for the inContext editor
